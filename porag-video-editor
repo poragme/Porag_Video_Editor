@@ -1,0 +1,3 @@
+#!/bin/sh
+# Porag Video Editor launcher
+exec python3 /usr/lib/porag-video-editor/porag_video_editor.py "$@"

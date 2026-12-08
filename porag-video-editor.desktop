@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Porag Video Editor
+Comment=Free video editor — trim, text, filters, music and HD export
+Exec=porag-video-editor
+Icon=porag-video-editor
+Categories=AudioVideo;Video;AudioVideoEditing;
+Terminal=false
+StartupNotify=true
